@@ -1,6 +1,8 @@
 <h1>Welcome to the django wiki!</h1>
 How to install in distribution based on ubuntu, first needed pip and virtualenv preinstalled pip and virtualenv.<br>
 
+link:https://www.digitalocean.com/community/tutorials/how-to-install-the-django-web-framework-on-ubuntu-14-04<br>
+
 Paste in your terminal, step by step;<br>
 
 Step 1 - "mkdir yourproject"<br>
