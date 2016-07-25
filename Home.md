@@ -3,8 +3,8 @@ How to install in distribution based on ubuntu, first needed pip and virtualenv 
 
 Paste in your terminal, step by step;<br>
 
-Step 1 - "mkdir your_project"<br>
-step 2 - "cd your_project"<br>
+Step 1 - "mkdir yourproject"<br>
+step 2 - "cd yourproject"<br>
 Step 3 - "virtualenv venv"<br>
 Step 4 - "virtualenv venv" or you can use an additional for this line "-p /usr/bin/python3"<br>
 step 5 - "source venv/bin/activate"<br>
