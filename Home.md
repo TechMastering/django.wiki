@@ -10,6 +10,6 @@ Step 4 - "virtualenv venv" or you can use an additional for this line "-p /usr/b
 step 5 - "source venv/bin/activate"<br>
 Step 6 - "pip install django" or update "pip install -U django"<br>
 Step 7 - "django-admin startproject yourproject"<br>
-Step 8 - "cd project"
-Step 9 - "python manage.py runserver"
+Step 8 - "cd project"<br>
+Step 9 - "python manage.py runserver"<br>
 Step 10 - use for exit "deactivate"<br>
