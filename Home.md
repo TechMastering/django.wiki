@@ -1,7 +1,7 @@
 <h1>Welcome to the django wiki!</h1>
 How to install in distribution based on ubuntu, first needed pip and virtualenv preinstalled pip and virtualenv.<br>
 
-Paste in your terminal step by step;<br>
+Paste in your terminal, step by step;<br>
 
 Step 1 - "mkdir your_project"<br>
 step 2 - "cd your_project"<br>
