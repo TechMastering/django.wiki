@@ -15,6 +15,6 @@ step 4 - "source venv/bin/activate"<br>
 Step 5 - "pip install -U django==1.6"<br>
 Step 6 - "django-admin startproject yourproject"<br>
 Step 7 - "cd project"<br>
-Step 8 - python manage.py migrate --run-syncdb<br>
+Step 8 - python manage.py syncdb<br>
 Step 9 - "python manage.py runserver"<br>
 Step 10 - use for exit "deactivate"<br>
